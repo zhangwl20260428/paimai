@@ -1,0 +1,63 @@
+.el-menu {
+  border-right: none;
+}
+
+.el-table {
+  margin-top: 20px;
+}
+
+.el-pagination {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.dialog-footer {
+  text-align: right;
+}
+
+.search-form {
+  padding: 20px;
+  background: #fff;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.avatar-uploader {
+  :deep(.el-upload) {
+    border: 1px dashed var(--el-border-color);
+    border-radius: 6px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: var(--el-transition-duration-fast);
+
+    &:hover {
+      border-color: var(--el-color-primary);
+    }
+  }
+
+  .el-upload-list__item {
+    transition: none !important;
+  }
+}
+
+.status-tag {
+  &.active {
+    color: #67c23a;
+    background-color: #f0f9eb;
+    border-color: #e1f3d8;
+  }
+
+  &.inactive {
+    color: #909399;
+    background-color: #f4f4f5;
+    border-color: #e9e9eb;
+  }
+}
